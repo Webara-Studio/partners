@@ -64,7 +64,7 @@ export default function ProgrammePage() {
       <section className="mx-auto max-w-[var(--max)] px-4 py-10 sm:px-6 sm:py-12">
         <h2 className="text-xl font-bold">Commission</h2>
         <p className="mt-2 text-sm text-muted">
-          GHS 2,500 for a qualifying basic website sale, plus 20% of eligible add-on services for the lifetime of the referred client relationship.
+          GHS 500 for a qualifying launch website sale, plus 20% of eligible add-on services for the lifetime of the referred client relationship.
         </p>
         <div className="mt-6 grid gap-4 md:grid-cols-2">
           <div className="rounded-xl border border-border bg-card p-6">
@@ -87,7 +87,7 @@ export default function ProgrammePage() {
           </div>
         </div>
         <p className="mt-4 text-xs text-muted">
-          Basic website commission becomes eligible only after the client completes payment.
+          Launch website commission becomes eligible only after the client completes payment.
           Add-on commission is calculated on eligible revenue actually collected by Webara.
           Payouts are processed manually with a receipt provided.
         </p>

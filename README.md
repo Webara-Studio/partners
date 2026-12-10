@@ -6,7 +6,7 @@ The Webara Partners Portal manages the full referral-partner lifecycle for Webar
 Application → Admin review → Approval → Manual account creation → Automatic partner provisioning → Onboarding → Dashboard access
 ```
 
-The portal is built with Next.js, Supabase Auth and PostgreSQL. It is designed for Webara's Ghana-focused referral programme, including GHS 2,500 qualifying basic-website commissions and 20% eligible net add-on commission.
+The portal is built with Next.js, Supabase Auth and PostgreSQL. It is designed for Webara's Ghana-focused referral programme, including GHS 500 qualifying launch-website commissions and 20% eligible net add-on commission.
 
 ## Production
 
@@ -97,10 +97,10 @@ After onboarding, the partner can access the portal and use the referral code to
 
 ## Commission model
 
-- **Basic website sale:** GHS 2,500 per qualifying sale
+- **Launch website sale:** GHS 500 per qualifying sale
 - **Eligible add-ons:** 20% of eligible net add-on revenue actually collected
 - Excludes VAT and statutory taxes, third-party costs, advertising spend, domains, payment-processing fees, refunds, credits, chargebacks and pass-through expenses
-- Basic commission becomes payable only after cleared payment and the applicable refund or cancellation period
+- Launch commission becomes payable only after cleared payment and the applicable refund or cancellation period
 
 ## Admin setup
 

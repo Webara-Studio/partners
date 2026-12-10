@@ -174,14 +174,14 @@ export const PROGRAMME_RULES = {
 
   /** Ghana partner commission structure */
   commissionTiers: {
-    website: { amount: 2500, currency: "GHS" },
+    website: { amount: 500, currency: "GHS" },
     web_app: { amount: null, currency: "GHS", label: "Agreed case-by-case" },
     other: { amount: null, currency: "GHS", label: "Agreed case-by-case" },
   },
   addOnCommission: { percentage: 20, currency: "GHS" },
 
   /** Current rule version — stored on each commission for historical integrity */
-  currentRuleVersion: "2026-08-gh-v2",
+  currentRuleVersion: "2026-12-gh-v3",
 
   /** Referral cookie duration in days */
   cookieExpiryDays: 90,

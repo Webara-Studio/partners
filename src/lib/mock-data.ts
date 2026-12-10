@@ -260,7 +260,7 @@ export const mockCommissions: Commission[] = [
     lead_id: "lead-001",
     referrer_id: "u-ref-001",
     type: "basic_website",
-    fixed_amount: 2500,
+    fixed_amount: 500,
     percentage: null,
     basis_amount: null,
     currency: "GHS",
@@ -296,7 +296,7 @@ export const mockPayouts: Payout[] = [
     id: "pay-001",
     commission_id: "comm-001",
     referrer_id: "u-ref-001",
-    amount: 2500,
+    amount: 500,
     currency: "GHS",
     method: "bank_transfer",
     status: "paid",
@@ -314,8 +314,8 @@ export const mockPayouts: Payout[] = [
 export const mockLeaderboard: LeaderboardEntry[] = [
   { rank: 1, display_name: "Ozzy Referrer", qualified_leads: 8, won_referrals: 3, total_payout: 7500, currency: "GHS" },
   { rank: 2, display_name: "Sarah K.", qualified_leads: 5, won_referrals: 2, total_payout: 5000, currency: "GHS" },
-  { rank: 3, display_name: "Marcus T.", qualified_leads: 4, won_referrals: 1, total_payout: 2500, currency: "GHS" },
-  { rank: 4, display_name: "Linda M.", qualified_leads: 3, won_referrals: 1, total_payout: 2500, currency: "GHS" },
+  { rank: 3, display_name: "Marcus T.", qualified_leads: 4, won_referrals: 1, total_payout: 500, currency: "GHS" },
+  { rank: 4, display_name: "Linda M.", qualified_leads: 3, won_referrals: 1, total_payout: 500, currency: "GHS" },
   { rank: 5, display_name: "David R.", qualified_leads: 2, won_referrals: 0, total_payout: 0, currency: "GHS" },
 ];
 

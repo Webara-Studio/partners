@@ -155,7 +155,7 @@ export default function ApplyPage() {
         <FormCheckbox checked={form.consent} onChange={(v) => set("consent", v)}>
           I agree to the programme terms and confirm that any leads I submit will be shared with the prospect&apos;s knowledge and consent.
           I understand that applications require approval, and that commission is payable only after a referred project is won and the client has completed payment.
-          The current programme offers GHS 2,500 for a qualifying basic website sale and 20% of eligible add-on services from clients I introduce.
+          The current programme offers GHS 500 for a qualifying launch website sale and 20% of eligible add-on services from clients I introduce.
         </FormCheckbox>
 
         {error && <p role="alert" className="rounded-lg border border-danger/40 bg-danger/10 p-3 text-sm text-danger">{error}</p>}

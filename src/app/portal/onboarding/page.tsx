@@ -72,7 +72,7 @@ export default function PartnerOnboardingPage() {
         <div>
           <h2 className="font-semibold text-cream">Accept the partner terms</h2>
           <p className="mt-2 text-sm leading-6 text-muted">
-            You will earn GHS 2,500 for each qualifying basic website sale and 20% of eligible net add-on revenue collected from clients you introduce. Commission is subject to cleared payment, applicable refund periods, duplicate-lead rules, clawbacks and the current partner agreement.
+            You will earn GHS 500 for each qualifying launch website sale and 20% of eligible net add-on revenue collected from clients you introduce. Commission is subject to cleared payment, applicable refund periods, duplicate-lead rules, clawbacks and the current partner agreement.
           </p>
         </div>
 
